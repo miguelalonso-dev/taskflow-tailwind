@@ -27,11 +27,18 @@ Aplicación web de gestión de tareas que permite crear, completar, eliminar y f
 
 ## 📁 Estructura
 ```
-Taskflow/
-├── index.html   # Estructura y estilos (Tailwind)
-├── app.js       # Lógica de la aplicación
-└── README.md    # Documentación
+taskflow-tailwind/
+├── index.html          # Estructura y estilos (Tailwind)
+├── app.js              # Lógica de la aplicación
+├── docs/
+│   └── wireframe.jpg   # Wireframe inicial (papel)
+└── README.md           # Documentación
 ```
+
+## 📐 Wireframe
+Antes de programar diseñé la distribución en papel: cabecera, formulario de nueva tarea, lista con filtros y panel lateral de estadísticas. En móvil, el panel de estadísticas pasa debajo de la lista.
+
+![Wireframe de TaskFlow](docs/wireframe.jpg)
 
 ## 🧩 Modelo de datos
 Cada tarea es un objeto con esta forma:
@@ -53,13 +60,13 @@ Cada tarea es un objeto con esta forma:
 - Estados de foco visibles (`focus-visible`)
 
 ## 🌿 Flujo de trabajo con Git
-Cada fase se desarrolló en una rama `feature/*` y se integró en `main` mediante pull request:
+Cada fase se desarrolló en una rama `feature/*` y se integró en `main` mediante pull request (los pull requests originales están en el repositorio [Taskflow](https://github.com/miguelalonso-dev/Taskflow/pulls?q=is%3Apr+is%3Aclosed), donde empezó el proyecto):
 `feature/estructura-inicial` → `feature/estructura-html` → `feature/estilos-css` → `feature/tailwind` → `feature/logica-js` → `feature/accesibilidad-extras`
 
 ## 📦 Instalación local
 ```bash
-git clone https://github.com/miguelalonso-dev/Taskflow.git
-cd Taskflow
+git clone https://github.com/miguelalonso-dev/taskflow-tailwind.git
+cd taskflow-tailwind
 ```
 Abre `index.html` en el navegador (o con la extensión Live Server de VS Code).
 
@@ -68,6 +75,11 @@ Abre `index.html` en el navegador (o con la extensión Live Server de VS Code).
 - Editar tareas existentes
 - Arrastrar y soltar para reordenar (drag and drop)
 - Fechas límite y recordatorios
+
+## 🗂️ Otros ejercicios de TaskFlow
+Este repositorio contiene **solo el primer ejercicio** (app con Tailwind y LocalStorage). Los ejercicios posteriores están en el repositorio [Taskflow](https://github.com/miguelalonso-dev/Taskflow):
+- **Integración de IA** (ChatGPT, Claude, Cursor, MCP, Copilot) → carpeta `docs/ai`
+- **Backend con Node.js + Express** → carpeta `server/` y `docs/backend-api.md`
 
 ## 👤 Autor
 **Miguel Ángel Alonso Mingorance** · Bootcamp Corner Estudios
